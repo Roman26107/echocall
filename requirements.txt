@@ -1,5 +1,5 @@
 aiogram==3.31.0
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 SQLAlchemy==2.0.55
 psycopg2-binary==2.9.13
 tzdata==2026.6
